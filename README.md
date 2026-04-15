@@ -24,7 +24,7 @@ A RESTful backend service built with FastAPI designed to help travelers plan the
 * Framework: FastAPI
 * Database: SQLite (SQLAlchemy ORM)
 * Validation: Pydantic models
-* HTTP Client: httpx (for external API calls)
+* HTTP Client: requests (for external API calls)
 
 ---
 
