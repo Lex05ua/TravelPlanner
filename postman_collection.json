@@ -1,0 +1,155 @@
+{
+  "info": {
+    "name": "Travel Planner API",
+    "_postman_id": "c7f2e9c4-1b1e-4c3e-9f8a-123456789000",
+    "description": "Postman collection for Travel Planner API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Project",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"My Trip\",\n  \"description\": \"Test project\",\n  \"start_date\": \"2025-01-01\",\n  \"places\": [\n    {\n      \"external_id\": 129884,\n      \"notes\": \"Must see\"\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/projects",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects"]
+        }
+      }
+    },
+    {
+      "name": "List Projects",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/projects",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects"]
+        }
+      }
+    },
+    {
+      "name": "Get Project",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/projects/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Project",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Updated Trip\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/projects/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Project",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:8000/projects/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1"]
+        }
+      }
+    },
+    {
+      "name": "Add Place to Project",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"external_id\": 27992,\n  \"notes\": \"Another place\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/projects/1/places",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1", "places"]
+        }
+      }
+    },
+    {
+      "name": "List Places for Project",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/projects/1/places",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1", "places"]
+        }
+      }
+    },
+    {
+      "name": "Get Place in Project",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/projects/1/places/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1", "places", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Place in Project",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"visited\": true\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/projects/1/places/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["projects", "1", "places", "1"]
+        }
+      }
+    }
+  ]
+}
