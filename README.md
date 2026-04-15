@@ -30,17 +30,15 @@ A RESTful backend service built with FastAPI designed to help travelers plan the
 
 ## 📂 Project Structure
 
-TravelPlanner/
-├── app/
-│   ├── database.py   # Database connection and session configuration
-│   ├── models.py     # SQLAlchemy database models
-│   ├── schemas.py    # Pydantic schemas (Request/Response validation)
-│   ├── crud.py       # CRUD logic and business rules
-│   └── main.py       # FastAPI application and API routes
-├── postman_collection.json # Ready-to-use API tests
-├── requirements.txt  # Project dependencies
-├── .gitignore        # Python/Bytecode/SQLite ignore rules
-└── README.md         # Documentation
+* **app/**
+    * **database.py** — DB connection
+    * **models.py** — SQLAlchemy models
+    * **schemas.py** — Pydantic schemas
+    * **crud.py** — Business logic
+    * **main.py** — API routes
+* **postman_collection.json** — API tests
+* **requirements.txt** — Dependencies
+* **README.md** — Documentation
 
 ---
 
